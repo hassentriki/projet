@@ -361,3 +361,13 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Web & Mobile (IoT Monitoring)
+web/node_modules/
+web/dist/
+web/.env
+web/.env.local
+mobile-app/
+*.keystore
+*.jks
+google-services.json
