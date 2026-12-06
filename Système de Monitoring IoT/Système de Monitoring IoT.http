@@ -1,0 +1,6 @@
+@Système_de_Monitoring_IoT_HostAddress = http://localhost:5211
+
+GET {{Système_de_Monitoring_IoT_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
