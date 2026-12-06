@@ -54,7 +54,7 @@ public class AuthController : ControllerBase
         {
             UserName = request.Email,
             Email = request.Email,
-            FullName = request.FullName,
+            FullName = string.IsNullOrWhiteSpace(request.FullName) ? request.Email : request.FullName,
             EmailConfirmed = true
         };
 
