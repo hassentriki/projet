@@ -371,3 +371,18 @@ mobile-app/
 *.keystore
 *.jks
 google-services.json
+
+# Local Android SDK & IDE files
+.idea/
+.knownPackages
+.temp/
+build-tools/
+cmake/
+emulator/
+extras/
+licenses/
+ndk/
+platform-tools/
+platforms/
+sources/
+system-images/

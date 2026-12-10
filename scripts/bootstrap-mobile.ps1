@@ -9,7 +9,7 @@ $AppName = 'IoTMonitor'
 & "$PSScriptRoot\sync-shared.ps1"
 
 if (-not (Test-Path $Dest)) {
-  npx --yes @react-native-community/cli@latest init $AppName --directory $Dest --skip-git-init
+  & "npx.cmd" --yes @react-native-community/cli@latest init $AppName --directory $Dest --skip-git-init
   if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 }
 
@@ -21,7 +21,7 @@ Copy-Item "$Root\mobile\App.tsx", "$Root\mobile\index.js" -Destination $Dest -Fo
 
 Push-Location $Dest
 try {
-  npm install `
+  & "npm.cmd" install `
     @react-navigation/native @react-navigation/native-stack @react-navigation/bottom-tabs `
     react-native-screens react-native-safe-area-context react-native-svg `
     @react-native-async-storage/async-storage `

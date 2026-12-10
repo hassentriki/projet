@@ -15,10 +15,12 @@ export function useAsync<T>(fn: () => Promise<T>, deps: unknown[], refreshMs?: n
   const [tick, setTick] = useState(0);
   const fnRef = useRef(fn);
   fnRef.current = fn;
+  const hasDataRef = useRef(false);
+  hasDataRef.current = data !== null;
 
   useEffect(() => {
     let cancelled = false;
-    setLoading(true);
+    if (!hasDataRef.current) setLoading(true);
     fnRef
       .current()
       .then((d) => {
